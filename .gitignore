@@ -1,0 +1,11 @@
+# Root monorepo gitignore
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+
+# Each package has its own .gitignore for specific ignores

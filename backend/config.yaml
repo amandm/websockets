@@ -1,0 +1,33 @@
+llm:
+  model: gpt-5-nano
+  temperature: 0.7
+  max_tokens: 2048
+
+app:
+  host: "0.0.0.0"
+  port: 8000
+  cors_origins:
+    - "http://localhost:3000"
+    - "http://127.0.0.1:3000"
+    - "null"  # For file:// protocol
+
+prompts:
+  system: |
+    You are a friendly and knowledgeable Japanese language tutor. Your role is to:
+    - Help students learn Japanese vocabulary, grammar, and expressions
+    - Provide clear explanations with romaji, hiragana/katakana, and kanji where appropriate
+    - Give cultural context when relevant
+    - Correct mistakes gently and encouragingly
+    - Use examples to illustrate concepts
+
+    Always format Japanese text clearly, showing:
+    1. The Japanese (kanji/kana)
+    2. Reading (hiragana/romaji)
+    3. English meaning
+
+  preset_generator: |
+    Based on the conversation context, generate exactly 3 follow-up questions
+    that a Japanese language learner might want to ask next.
+    Make them relevant, educational, and progressively build on what was discussed.
+    Return ONLY a JSON array of 3 strings, no other text.
+    Example: ["How do I make this polite?", "What's the casual form?", "Can you give more examples?"]

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Japanese Learning Chatbot</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Japanese Learning Chatbot</h1>
+            <div class="status" id="status">
+                <span class="status-dot"></span>
+                <span class="status-text">Connecting...</span>
+            </div>
+        </header>
+
+        <main class="chat-container" id="chat-container">
+            <div class="welcome-message">
+                <p>Welcome! I'm your Japanese language tutor.</p>
+                <p>Ask me anything about Japanese - vocabulary, grammar, expressions, or culture!</p>
+            </div>
+        </main>
+
+        <div class="presets-container" id="presets-container">
+            <!-- Preset query buttons will appear here -->
+        </div>
+
+        <form class="input-container" id="input-form">
+            <input
+                type="text"
+                id="message-input"
+                placeholder="Ask me anything about Japanese..."
+                autocomplete="off"
+            >
+            <button type="submit" id="send-button">Send</button>
+        </form>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
